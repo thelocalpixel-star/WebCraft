@@ -168,7 +168,6 @@ def article_html(article, labels, shell):
     market = ' · '.join(labels[key] for key in article.markets)
     return f'''{head}</head>
 <body class="studio-layout studio-article">
-<a class="skip" href="#main">Skip to content</a>
 {header}
 <main id="main"><article class="wrap article">
 <a class="article-back textlink" href="/insights.html">← All guides</a>
