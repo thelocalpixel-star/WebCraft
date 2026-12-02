@@ -9,10 +9,6 @@
     }
   }
 
-  document.querySelectorAll('input[name="source_page"]').forEach(field => {
-    field.value = location.pathname;
-  });
-
   document.querySelectorAll('a[href]').forEach(link => {
     let url;
     try {
@@ -47,10 +43,20 @@
   document.querySelectorAll('form[action="https://api.web3forms.com/submit"]').forEach(form => {
     const button = form.querySelector('button[type="submit"]');
     const status = form.querySelector('[role="status"]');
+    const source = form.elements.namedItem('source_page');
+    const subject = form.elements.namedItem('subject');
     let pending = false;
     let started = false;
     const invalidFields = new Set();
     const label = button?.textContent;
+    const pageLabel = location.pathname.split('/').filter(Boolean).pop()?.replace(/\.html$/, '');
+
+    function setSource() {
+      if (source) source.value = location.origin + location.pathname;
+      if (subject) subject.value = 'WebCraft project inquiry — ' + (pageLabel && pageLabel !== 'index' ? pageLabel : 'Homepage');
+    }
+
+    setSource();
 
     function recordStart() {
       if (started || pending || form.elements.namedItem('botcheck')?.checked) return;
@@ -90,18 +96,21 @@
       // Native POST remains available. Only the fetch path can observe provider acceptance.
       if (!canSubmitWithFetch || !button || !status) return;
       event.preventDefault();
+      const payload = new FormData(form);
       pending = true;
-      button.disabled = true;
+      // Keep the button focusable while the request runs. The guard above blocks repeat submits.
+      button.setAttribute('aria-disabled', 'true');
+      button.setAttribute('aria-busy', 'true');
       button.textContent = 'Sending your inquiry…';
-      form.setAttribute('aria-busy', 'true');
       status.textContent = 'Sending your inquiry…';
       let accepted = false;
       let deliveryError = 'request_unconfirmed';
       try {
         const response = await fetch(form.action, {
           method: 'POST',
-          headers: {'Content-Type': 'application/json', Accept: 'application/json'},
-          body: JSON.stringify(Object.fromEntries(new FormData(form).entries())),
+          // Native multipart encoding avoids the JSON CORS preflight.
+          headers: {Accept: 'application/json'},
+          body: payload,
           ...(typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function'
             ? {signal: AbortSignal.timeout(20000)} : {})
         });
@@ -123,9 +132,9 @@
         status.textContent = 'We could not confirm your inquiry was received. Your details are still here. Please email Hello@localwebcraft.com or call (423) 401-8663 before trying again.';
       } finally {
         pending = false;
-        button.disabled = false;
+        button.removeAttribute('aria-disabled');
+        button.removeAttribute('aria-busy');
         button.textContent = label;
-        form.removeAttribute('aria-busy');
       }
 
       if (accepted) {
@@ -133,12 +142,9 @@
         form.reset();
         started = false;
         invalidFields.clear();
-        const source = form.elements.namedItem('source_page');
-        if (source) source.value = location.pathname;
-        status.textContent = 'Your inquiry has been received. Thank you for telling us about your project.';
+        setSource();
+        status.textContent = 'Your inquiry was submitted successfully. Thank you for telling us about your project.';
       }
-      status.setAttribute('tabindex', '-1');
-      status.focus();
     });
   });
 }());
