@@ -127,8 +127,7 @@ def snippet(article, location, teaser=False):
     return (
         f'<li data-guide><a href="/{article.filename}"><span class="library-card-meta">'
         f'<span>{escape(location)}</span><time datetime="{day}">{stamp}</time></span>'
-        f'<strong>{escape(article.title)}</strong>{description}'
-        f'<span class="library-arrow" aria-hidden="true">↗</span></a></li>'
+        f'<strong>{escape(article.title)}</strong>{description}</a></li>'
     )
 
 
@@ -170,14 +169,16 @@ def article_html(article, labels, shell):
 <body class="studio-layout studio-article">
 {header}
 <main id="main"><article class="wrap article">
-<a class="article-back textlink" href="/insights.html">← All guides</a>
+<header>
+<a class="article-back textlink" href="/insights.html">All guides</a>
 <p class="eyebrow">{escape(market)}</p>
 <h1>{escape(article.title)}</h1>
+<p class="article-meta">WebCraft · <time datetime="{day}">{day:%B} {day.day}, {day.year}</time> · {category}</p>
 <p class="lead">{escape(article.lead)}</p>
-<p class="article-meta">By WebCraft · Published <time datetime="{day}">{day:%B} {day.day}, {day.year}</time> · {category}</p>
+</header>
 {sections}
-<section class="related"><h2>WebCraft services</h2>
-<p><a href="/{article.service}.html">{category}</a> · <a href="/{article.service}.html#contact">Ask about your project ↗</a></p>
+<section class="related"><h2>Related services</h2>
+<p><a href="/{article.service}.html">{category}</a> · <a href="/{article.service}.html#contact">Ask about your project</a></p>
 <ul>{city_links}</ul>
 </section>
 </article></main>
@@ -210,7 +211,7 @@ def update_indexes(output, articles, labels):
                       f'<ul class="library-cards">{links}</ul></details>')
     disclosure = ''.join(groups)
     featured = (f'<section class="library-section" id="daily-guides" data-library-section data-topic="Daily guides">'
-                f'<header class="section-title"><h2>New from WebCraft</h2></header>'
+                f'<header class="section-title"><h2>Recent guides</h2></header>'
                 f'<ul class="library-cards">{cards}</ul>{disclosure}</section>')
     insights = output / 'insights.html'
     marker = one_match(r'<section class="library-section" id="service-guides"[^>]*>', insights.read_text())
@@ -221,10 +222,10 @@ def update_indexes(output, articles, labels):
         path = output / (page + '.html')
         text = path.read_text()
         links = ''.join(f'<li><a href="/{item.filename}">{escape(item.title)}</a></li>' for item in reversed(items))
-        list_html = f'<ul class="city-guide-links" aria-label="New from WebCraft">{links}</ul>'
+        list_html = f'<ul class="city-guide-links" aria-label="Recent guides">{links}</ul>'
         if page in EXTRA_MARKETS:
             start = '<section class="guide-services">'
-            block = f'<section class="related"><h2>New from WebCraft</h2>{list_html}</section>'
+            block = f'<section class="related"><h2>Recent guides</h2>{list_html}</section>'
             replacement = block + start
         else:
             start = one_match(r'<section class="wrap section city-reading"[^>]*>\s*(?:<header class="section-title">.*?</header>|<h2>.*?</h2>)', text)
