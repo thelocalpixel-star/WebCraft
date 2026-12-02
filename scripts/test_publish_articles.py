@@ -1,6 +1,7 @@
 from collections import Counter
 from datetime import datetime, timedelta
 from pathlib import Path
+import re
 from tempfile import TemporaryDirectory
 from unittest import TestCase, main
 import xml.etree.ElementTree as ET
@@ -36,7 +37,7 @@ class PublishingTest(TestCase):
         expected = {FIRST_DAY + timedelta(days=offset): 32 for offset in range(RELEASE_DAYS)}
         self.assertEqual(actual, expected)
 
-    def test_every_staged_article_has_one_canonical_url(self):
+    def test_full_schedule_preserves_article_design_and_canonical_urls(self):
         end = datetime.fromisoformat('2026-12-22T14:17:00+00:00')
         names = build(ROOT, self.output, end)
         self.assertEqual(len(names), 960)
@@ -46,10 +47,25 @@ class PublishingTest(TestCase):
         original = ET.parse(ROOT/'sitemap.xml').findall('{*}url/{*}loc')
         self.assertEqual(len(urls), len(original) + len(names))
         insights = (self.output/'insights.html').read_text()
+        reference = (ROOT/'cleveland-website-cost.html').read_text()
+        shared_design = [
+            re.search(pattern, reference, re.S).group()
+            for pattern in (
+                r'<link\b[^>]*href="/studio\.css(?:\?[^"]*)?"[^>]*>',
+                r'<header class="wrap nav">.*?</header>',
+                r'<footer class="wrap">.*?</footer>',
+            )
+        ]
+        self.assertEqual((self.output/'studio.css').read_bytes(), (ROOT/'studio.css').read_bytes())
         for name in names:
-            self.assertTrue((self.output/name).is_file())
-            self.assertIn('/'+name, insights)
-            self.assertIn('https://localwebcraft.com/'+name, urls)
+            with self.subTest(article=name):
+                page = (self.output/name).read_text()
+                self.assertIn('/'+name, insights)
+                self.assertIn('https://localwebcraft.com/'+name, urls)
+                for fragment in shared_design:
+                    self.assertIn(fragment, page)
+                self.assertIn('<body class="studio-layout studio-article">', page)
+                self.assertRegex(page, r'<article class="wrap article">\s*<header>')
 
 
 if __name__ == '__main__':
