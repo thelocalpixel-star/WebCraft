@@ -2,7 +2,7 @@
 # A URL checklist for a Cleveland website redesign
 Changing your page names can break old links even if the new website works perfectly. Before a Cleveland redesign, make a list of the addresses that customers, referrals and Google already use.
 ## Make a before-and-after sheet
-Start with your sitemap, pages that receive search visits and links you’ve shared on invoices or business listings. Use four columns: old URL, new URL, reason for the move and who will test it. Keep an existing address when the replacement serves the same purpose and the current URL is still useful.
+Start with your sitemap, pages that receive search visits and links you’ve shared on invoices or business listings. Use four columns: old URL, new URL, reason for the move and who will test it. Keep an existing address when the replacement serves the same purpose and the current URL is still useful. For the package and the next step, see our [web design Cleveland, TN](/web-design-cleveland-tn.html) page.
 ## Give each moved page a destination
 If /deck-repair.html becomes /services/deck-repair.html, send visitors straight to that service page. Avoid sending every retired address to the homepage. When two pages genuinely cover the same work, choose the stronger replacement and update links inside the site too.
 ## Test the links people actually use
@@ -23,7 +23,7 @@ On the first normal business day, remove expired notices and check your listing,
 # How to track email link clicks on a Knoxville business website
 A click on an email address means someone opened or tried to open a mail app. Keep it as a useful sign of intent. Your inbox remains the record of messages that actually arrived.
 ## Pick one event name
-Use email_click for mail links on the site. Record the page category and where the link appeared, such as footer or contact page. Leave the visitor’s email address and message out of analytics. Avoid sending full link data if the address or a prefilled subject contains information you shouldn’t collect.
+Use email_click for mail links on the site. Record the page category and where the link appeared, such as footer or contact page. Leave the visitor’s email address and message out of analytics. Avoid sending full link data if the address or a prefilled subject contains information you shouldn’t collect. Our [web design Knoxville, TN](/web-design-knoxville-tn.html) page has the package, the price, and the next step.
 ## Run two browser checks
 Click a visible email link on desktop and on a phone and confirm that only one event appears for each click. Then select and copy the address without clicking it. That action should produce no click event.
 ## Review results with inquiry history
@@ -84,7 +84,7 @@ Label your own test activity and compare accepted messages with the event count 
 # Website hosting handoff checklist for Blue Ridge businesses
 If a vendor changes or someone leaves the team, your Blue Ridge business should still be able to renew its domain, edit basic information and reach support.
 ## Write down five places to find
-List the domain registrar, DNS provider, website host, email provider and form delivery service. Some may use the same login, but they have different responsibilities. Record who owns the account, who pays and where support tickets go.
+List the domain registrar, DNS provider, website host, email provider and form delivery service. Some may use the same login, but they have different responsibilities. Record who owns the account, who pays and where support tickets go. See our [website hosting and maintenance](/web-hosting.html) page for the details.
 ## Move access with roles
 Ask providers to invite another authorized person using their own login when possible. Confirm which role can change billing or reset access. Avoid sending the team’s shared password in an email thread.
 ## Practice a small change
@@ -197,7 +197,7 @@ After the event, compare visits with accepted inquiries and bookings. A scan alo
 # Check for duplicate package URLs on a Pigeon Forge website
 Booking filters and campaign links can create several addresses for the same offer. Pick the address customers should share and check that the site points to it consistently.
 ## List how people reach the offer
-Open the package from the main navigation, a promo email and the booking widget. Compare the content at each address. If a link only adds a tracking label and the offer stays the same, it usually doesn’t need its own page in the sitemap.
+Open the package from the main navigation, a promo email and the booking widget. Compare the content at each address. If a link only adds a tracking label and the offer stays the same, it usually doesn’t need its own page in the sitemap. For the package and the next step, see our [web design Pigeon Forge, TN](/web-design-pigeon-forge-tn.html) page.
 ## Tell search engines which page you prefer
 Use the preferred address in internal links and the sitemap. Add a canonical to duplicate versions when appropriate. Keep separate pages when packages have different terms or benefits that deserve their own description.
 ## Check what Google chose
@@ -249,7 +249,7 @@ Review a sample of accepted and declined jobs. If lots of requests come from a p
 # Make a Decatur business quote form easier to fill out
 A good quote form tells customers what to enter, what is required and how to recover from a mistake. Clear labels are especially useful on a phone.
 ## Give each field a visible label
-Keep labels above or beside their fields. Use placeholders only for helpful examples since they disappear when someone types. Show which fields are required and ask for the minimum details your team needs to respond.
+Keep labels above or beside their fields. Use placeholders only for helpful examples since they disappear when someone types. Show which fields are required and ask for the minimum details your team needs to respond. Our [web design Decatur, GA](/decatur-web-design.html) page has the package, the price, and the next step.
 ## Explain errors at the field
 If an email address looks incomplete, explain what to correct next to the email input. Preserve the other answers so a visitor doesn’t have to enter them twice. After success, say what happened and what reply to expect.
 ## Run a five-minute keyboard check
@@ -291,7 +291,7 @@ After the change, send a new email from an outside account and reply from the bu
 # A monthly inquiry report for a Marietta business website
 Review where good inquiries came from so you know whether to improve a website page, adjust a campaign or make it easier to respond.
 ## Start with received inquiries
-Count accepted contacts for the month from your inbox or CRM. Mark each as a service fit, location fit or follow-up needed. Record the source only when you have evidence, and keep personal details out of any shared analytics export.
+Count accepted contacts for the month from your inbox or CRM. Mark each as a service fit, location fit or follow-up needed. Record the source only when you have evidence, and keep personal details out of any shared analytics export. Our [web design Marietta, GA](/marietta-web-design.html) page has the package, the price, and the next step.
 ## Compare with website data
 Review the same dates in GA4 and note the paths people commonly took. Look for pages that bring useful contacts and pages with visits but few next steps. Keep analytics totals separate from the inbox when consent or tracking gaps leave some visits unmeasured.
 ## Pick one change for next month

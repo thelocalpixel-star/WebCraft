@@ -6,10 +6,19 @@ from tempfile import TemporaryDirectory
 from unittest import TestCase, main
 import xml.etree.ElementTree as ET
 
-from publish_articles import build, load_articles, FIRST_DAY, RELEASE_DAYS, ROOT
+from publish_articles import build, load_articles, render_copy, FIRST_DAY, RELEASE_DAYS, ROOT
 
 
 class PublishingTest(TestCase):
+    def test_internal_link_token_renders_and_escapes(self):
+        rendered = render_copy('See our [web design Cleveland, TN](/web-design-cleveland-tn.html) page.')
+        self.assertIn('<a href="/web-design-cleveland-tn.html">web design Cleveland, TN</a>', rendered)
+        self.assertIn('See our', rendered)
+        escaped = render_copy('A <script> tag and [not a link](https://example.com/x) stay literal.')
+        self.assertIn('&lt;script&gt;', escaped)
+        self.assertNotIn('<a href="https://example.com', escaped)
+        self.assertIn('[not a link](https://example.com/x)', escaped)
+
     def setUp(self):
         self.temp = TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)

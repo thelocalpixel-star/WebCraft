@@ -88,6 +88,9 @@ def load_articles(source):
             while body and body[0].startswith('## '):
                 if len(body) < 2 or body[1].startswith(('#', '@')):
                     raise ValueError(f'Empty article section: {slug}')
+                for _, target in LINK_TOKEN.findall(body[1]):
+                    if not (source / target.lstrip('/')).exists():
+                        raise ValueError(f'Unknown internal link target: {slug} -> {target}')
                 sections.append((body[0][3:], body[1]))
                 body = body[2:]
             for reference in body:
@@ -118,6 +121,18 @@ def one_match(pattern, text):
     if not match:
         raise ValueError(f'Could not locate site template marker: {pattern}')
     return match.group()
+
+
+# Section copy is plain text, except for internal links written as
+# [anchor text](/page.html). Only relative .html targets inside this site
+# are allowed; anything else stays literal text. Targets are validated
+# against the repo in load_articles, so a typo fails the build, not the page.
+LINK_TOKEN = re.compile(r'\[([^\]\[]+)\]\((/[A-Za-z0-9][A-Za-z0-9\-/]*\.html)\)')
+
+
+def render_copy(copy):
+    """Render section copy as HTML, turning [anchor](/page.html) into a link."""
+    return LINK_TOKEN.sub(lambda m: f'<a href="{m.group(2)}">{m.group(1)}</a>', escape(copy))
 
 
 def snippet(article, location, teaser=False):
@@ -156,7 +171,7 @@ def article_html(article, labels, shell):
     }
     head += '<script type="application/ld+json">' + json.dumps(schema, ensure_ascii=False).replace('<', '\\u003c') + '</script>'
     sections = ''.join(
-        f'<section><h2>{escape(heading)}</h2><p>{escape(copy)}</p></section>'
+        f'<section><h2>{escape(heading)}</h2><p>{render_copy(copy)}</p></section>'
         for heading, copy in article.sections
     )
     if article.sources:
