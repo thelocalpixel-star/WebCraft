@@ -146,16 +146,27 @@ def snippet(article, location, teaser=False):
     )
 
 
-def article_html(article, labels, shell):
+def first_sentence(lead):
+    # Use the complete first sentence in link previews.
+    return re.split(r'(?<=[.!?])\s+', lead, maxsplit=1)[0]
+
+
+def article_html(article, labels, shell, duplicate_descriptions=frozenset()):
     head, header, footer = shell
     title = article.title + ' | WebCraft'
-    # Use the complete first sentence in link previews.
-    first_sentence = re.split(r'(?<=[.!?])\s+', article.lead, maxsplit=1)[0]
     day = article.publish_at.date()
+    market = ' · '.join(labels[key] for key in article.markets)
+    description = first_sentence(article.lead)
+    if description in duplicate_descriptions:
+        # City variants of one topic share a lead sentence; prefix the market
+        # so every page keeps a unique description (still <=160 chars).
+        description = f'{market}: {description}'
+        if len(description) > 160:
+            raise ValueError(f'Description over 160 chars after market prefix: {article.slug}')
     head = re.sub(r'<title>.*?</title>', lambda _: f'<title>{escape(title)}</title>', head)
     values = {
-        'description': first_sentence, 'og:url': article.url, 'og:title': title,
-        'og:description': first_sentence, 'twitter:title': title, 'twitter:description': first_sentence,
+        'description': description, 'og:url': article.url, 'og:title': title,
+        'og:description': description, 'twitter:title': title, 'twitter:description': description,
         'article:published_time': str(day), 'article:modified_time': str(day),
     }
     for attr, value in values.items():
@@ -163,7 +174,7 @@ def article_html(article, labels, shell):
     head = re.sub(r'(<link rel="canonical" href=")[^"]*', lambda m: m[1]+article.url, head)
     schema = {
         '@context': 'https://schema.org', '@type': 'Article', 'headline': article.title,
-        'description': first_sentence, 'datePublished': article.publish_at.isoformat(),
+        'description': description, 'datePublished': article.publish_at.isoformat(),
         'dateModified': article.publish_at.isoformat(), 'mainEntityOfPage': article.url,
         'image': ORIGIN + '/assets/webcraft-digital-sculpture.jpg',
         'author': {'@type': 'Organization', 'name': 'WebCraft', 'url': ORIGIN+'/'},
@@ -179,7 +190,6 @@ def article_html(article, labels, shell):
         sections += f'<section><h2>References</h2><ul>{references}</ul></section>'
     city_links = ''.join(f'<li><a href="/{city}.html">{escape(labels[city])}</a></li>' for city in article.markets)
     category = SERVICES[article.service]
-    market = ' · '.join(labels[key] for key in article.markets)
     return f'''{head}</head>
 <body class="studio-layout studio-article">
 {header}
@@ -275,8 +285,14 @@ def build(source, output, now):
         one_match(r'<header class="wrap nav">.*?</header>', template),
         one_match(r'<footer class="wrap">.*?</footer>', template),
     )
+    # First sentences shared by more than one article (city variants of one
+    # topic) get a market prefix in article_html so descriptions stay unique.
+    # Computed over the full schedule, not just due articles, so a description
+    # never flips between prefixed and unprefixed as later batches publish.
+    counts = Counter(first_sentence(article.lead) for article in articles)
+    duplicate_descriptions = {sentence for sentence, n in counts.items() if n > 1}
     for article in due:
-        (output / article.filename).write_text(article_html(article, labels, chrome), encoding='utf-8')
+        (output / article.filename).write_text(article_html(article, labels, chrome, duplicate_descriptions), encoding='utf-8')
     touched = update_indexes(output, due, labels)
 
     sitemap = output / 'sitemap.xml'
