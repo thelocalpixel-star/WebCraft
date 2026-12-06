@@ -1,5 +1,5 @@
 @@ cleveland-landing-page-match-tn | google-ads | web-design-cleveland-tn
-# Match a Cleveland Google ad to the right landing page
+# Match a Cleveland Google ad to the right page
 A search ad for deck replacement should open a page where the visitor can confirm the offer and take a next step. Test the connection before buying more clicks.
 ## Compare the exact wording
 Read the ad and the landing page one after the other. If the ad promises deck replacement, don’t lead with covered porch repairs. If important restrictions affect the job, put them next to the offer.
@@ -11,7 +11,7 @@ List search terms you can see and the jobs your team received. If a request for 
 A sample deck request describes a 12-by-16-foot platform with one set of stairs and a railing. Ask the owner to show the underside if it can be photographed safely. Label the example as a replacement inquiry so customers don’t mistake it for an inspection or a materials quote.
 
 @@ chattanooga-source-medium-inquiry-check-tn | analytics | web-design-chattanooga-tn
-# Compare inquiry sources for after-hours office cleaning in Chattanooga
+# Office cleaning inquiry sources in Chattanooga
 Traffic reports show where visits came from. A business may also need an intake history to tell which visits became useful inquiries. Put the two views side by side without mixing their definitions.
 ## Use a single review period
 Look at visits to the janitorial service overview and accepted requests for the same dates. Group known sources such as organic search, paid search and partner referrals. Keep inquiries with an unknown source in their own row.
@@ -23,7 +23,7 @@ Look at steps that matter to commercial cleaners, such as whether requests inclu
 Picture a bilingual office with locked meeting rooms and a 7 p.m. access window. The useful first reply asks which doors can be opened after hours, whether floors can dry overnight and who can confirm the final walkthrough.
 
 @@ knoxville-photo-permission-workflow-tn | web-design | web-design-knoxville-tn
-# A website photo checklist for Knoxville dog groomers
+# Photo checklist for Knoxville dog groomers
 Use photos to help people judge full dog grooming. Make the image selection part of the job so you don’t end up with a gallery of pictures that say nothing about the service.
 ## Make a shot request
 List the detail that matters from appointment duration, coat care and pickup. Ask for an overview and one close-up. If the image would expose a home address, name or face, plan a different angle or obtain permission first.
@@ -35,7 +35,7 @@ Compress images and check a narrow screen. Put information a visitor needs in ne
 Start with a hypothetical long-haired dog that mats easily. The first message tells staff the coat condition and the last grooming date. That helps staff decide whether the usual time slot is enough before anyone promises a pickup time.
 
 @@ athens-third-party-booking-handoff-tn | web-hosting | web-design-athens-tn
-# Review booking tool access before an Athens website handoff
+# Booking tool access for an Athens handoff
 A working booking button may depend on another company’s dashboard. Include that service in the handoff so independent bakeries can update availability without contacting a former vendor.
 ## Find the account the button uses
 Follow the link on the cake order page and locate the dashboard that owns it. Record who pays, who is responsible for dietary requests, design references and pickup window and whether customer messages go to the business.
@@ -47,7 +47,7 @@ Document where the website link can be replaced if the provider changes. Make a 
 Use a sample order for a 20-serving cake with Friday pickup. Show how a photo reference, serving count and allergy question change the follow-up. If the bakery cannot accommodate a dietary request, the reply should make that clear before a deposit.
 
 @@ ooltewah-search-campaign-brief-tn | google-ads | web-design-ooltewah-tn
-# A Google Ads campaign brief for backyard fence installation in Ooltewah
+# Ads brief for fence installation in Ooltewah
 Write the brief before opening the campaign settings. Give the person building it one service, a realistic coverage area and an action the team can handle.
 ## Name the job and who should see it
 State where fence installers can take work and what an appropriate job looks like. Use a search for individual fence panels as an example to discuss before picking keywords. Put gate replacement in a separate group if it requires a different page or budget.
@@ -59,7 +59,7 @@ Pick an accepted form or a useful call measurement and test it before launch. Se
 Picture a homeowner with a narrow side gate and a yard that slopes toward the back. A photo from each end of the proposed fence can explain the slope in a way a single length cannot. Confirm gate width before asking them to choose material.
 
 @@ dayton-form-duplicate-diagnosis-tn | analytics | web-design-dayton-tn
-# Find duplicate form events in GA4 for a Dayton business site
+# Find duplicate form events in GA4: Dayton
 A report can count a single request twice if two tags fire or a thank-you page counts on refresh. Test the path for pontoon detailing before using lead totals in a paid search report.
 ## Send one marked test
 Use a test inquiry with boat length and where it can be accessed and note exactly when it was submitted. Compare the analytics events with the messages the inbox received. Use a test or debug setup so the event is easy to identify.
@@ -71,7 +71,7 @@ After a fix, repeat the tests and note which event should appear. Ask the owner 
 For a 24-foot pontoon on a trailer, ask where both sides of the boat can be reached and whether water or power is available. A mobile detailer may need a different plan if the customer expects the work to happen at a crowded launch.
 
 @@ asheville-service-not-included-nc | web-design | web-design-asheville-nc
-# Explain what beginner wheel classes includes on an Asheville website
+# What wheel classes includes in Asheville
 A good description gives someone enough information to buy the right service. Start with what gets done, then mention the conditions that make a job a different request.
 ## Describe the boundaries in useful language
 Use examples from skill level, accessibility and firing options, and say which choices affect the scope. If private group sessions is sold separately, give it a sensible next step. Keep technical terms only where the customer needs them.
@@ -83,7 +83,7 @@ Ask for group size and preferred session date so you can tell whether it’s in 
 For a sample session with six first-time students, clarify who can retrieve the fired pieces and when. People can choose a class with more confidence when the page explains whether returning to the studio is part of the experience.
 
 @@ atlanta-form-delivery-monitor-ga | web-hosting | web-design-atlanta-ga
-# Check whether team headshots inquiries still reach the inbox in Atlanta
+# Team headshots inbox check in Atlanta
 A contact page can look fine even when messages aren’t reaching the business. Keep a lightweight form delivery check in your website maintenance routine.
 ## Send a labeled test
 Submit a safe sample containing the headcount and number of locations and a clear TEST label. Check the intended inbox and spam folder. If an automatic reply goes out, verify its wording and sender.
@@ -95,7 +95,7 @@ Repeat after mail settings, form software or website hosting changes. Record whe
 For a 15-person headshot assignment across two offices, ask who signs off on the delivery schedule and how the finished files will be used. The customer then knows whether to budget for one setup or two.
 
 @@ blue-ridge-local-referral-link-check-ga | local-seo | web-design-blue-ridge-ga
-# Audit referral links to a Blue Ridge business website
+# Audit referral links to a Blue Ridge website
 People often arrive from a trade group, supplier or partner instead of a search result. Follow those links and see whether they land where someone can understand cabin turnover coordination.
 ## Make a list from real referrals
 Ask how recent customers heard about you. Note the organizations that already refer work and which page they point to. Open each public link. If an old link still gets traffic, give it a relevant destination.
@@ -107,7 +107,7 @@ Have another person open the link and try the contact path. Give your referral p
 Picture a cabin with a same-day turnaround and a steep final driveway. Set the expected time window and describe how access codes will be shared privately. The owner can identify a scheduling conflict before handing over a booking calendar.
 
 @@ cartersville-ga4-event-name-sheet-ga | analytics | web-design-cartersville-ga
-# Make a GA4 event naming sheet for Cartersville garage door installers
+# GA4 event names for Cartersville garage doors
 Start by listing the customer actions you need to understand for garage door replacement. A small naming sheet gives your team and developer a shared definition to test.
 ## Name actions by what happened
 Separate contact link clicks from confirmed submissions and completed bookings. Include the name, trigger, page and how the behavior will be tested. Use a service label such as opener replacement where it helps interpretation.
@@ -119,7 +119,7 @@ Use the same event name when the same event moves to a new page. When a rule cha
 For a door replacement inquiry, ask whether the quoted work includes the opener and how the garage ceiling is configured. A customer may have a functioning opener and only want to replace the door. The next steps differ in each case.
 
 @@ collegedale-quote-comparison-tn | web-design | web-design-collegedale-tn
-# How to compare website quotes for Collegedale music teachers
+# Compare quotes for Collegedale music teachers
 Use one brief when asking designers to price a website for beginner piano lessons. Different assumptions about pages, forms and ongoing work can make two apparently similar bids hard to compare.
 ## Give every designer the same example
 Send the current lesson inquiry page and describe what a customer should be able to do there. If you need to ask for the learner’s level and preferred time, provide an example of the information that should reach your inbox.
@@ -131,7 +131,7 @@ Ask to see how the quote path will work on a phone. Write an acceptance checklis
 For a parent comparing lesson slots, show a hypothetical midweek opening and what happens during holiday breaks. State whether the student needs access to a keyboard at home so the family can plan before committing.
 
 @@ cookeville-website-update-budget-tn | web-hosting | web-design-cookeville-tn
-# What to include in a monthly website care plan in Cookeville
+# Monthly website care plan in Cookeville
 Start with the jobs you actually expect someone to do for the website. A care plan for cabinet refinishers should explain how the team can request changes to kitchen cabinet refinishing and what happens when something breaks.
 ## List small updates separately
 Examples might include changes to door count, existing paint and ventilation, edits to opening hours or replacing a photo. Explain how often these can be requested and whether someone checks the change on a phone.
@@ -143,7 +143,7 @@ Write down which inbox or ticket channel to use and the response window. Decide 
 Use a sample kitchen with painted cabinet fronts, worn handles and one swollen drawer. Make clear that photos start a scope discussion and that the drawer may need separate work. This gives the customer a reason to send more than a wide room photo.
 
 @@ crossville-profile-hours-consistency-tn | local-seo | web-design-crossville-tn
-# Keep online hours consistent for Crossville flooring installers
+# Online hours for Crossville flooring installers
 Pick one owner for website hours, public listings and booking schedules. Customers should be able to agree on when they can call or visit before coming to you.
 ## Write down the different kinds of hours
 Separate customer hours, call availability and appointment windows. Those can differ for luxury vinyl plank installation. Record which rule applies to carpet removal before updating a shared profile.
@@ -155,7 +155,7 @@ Look at the public hours on a phone and try the contact option outside the norma
 For a flooring inquiry that includes a hallway and two bedrooms, ask for where each new floor meets existing flooring. A customer may expect trim or furniture moving in the same job. State how you handle those tasks before comparing prices.
 
 @@ dalton-holiday-ad-pause-check-ga | google-ads | web-design-dalton-ga
-# A holiday and availability checklist for Dalton search ads
+# Holiday checklist for Dalton search ads
 Before changing hours or capacity, check campaigns for chair reupholstery that promise a call, quote or appointment. Keep the ad, landing page and team’s coverage in agreement.
 ## Write down the temporary offer
 Record the dates and the service the team can still deliver. If cushion replacements remains available, decide whether it needs different messaging. Make changes when they matter to a buying decision.
@@ -167,7 +167,7 @@ Record the settings changed and give one person responsibility for restoring the
 Consider two matching chairs with different wear on the seat. Request a front and side photo of each and ask whether the existing frame feels loose. Handle pickup and fabric selection as separate decisions so neither is assumed.
 
 @@ gatlinburg-mobile-inquiry-path-tn | web-design | web-design-gatlinburg-tn
-# Test the mobile inquiry path for guided nature walks in Gatlinburg
+# Nature walks mobile inquiries in Gatlinburg
 Open the guided walk booking page on a phone as if you’ve never seen it. The goal is to find guided nature walks, decide whether it fits and reach the correct person without searching the navigation again.
 ## Start from a shared link
 Send yourself the page in a text message and open it. Can you still tell who the business is and which job it takes? Place route difficulty, weather and footwear beside the relevant description so customers can decide without bouncing between tabs.
@@ -179,7 +179,7 @@ Submit a test in staging and then use the browser’s back button. Confirm that 
 For a small group choosing a walk, give one example of how wet weather affects route choice. Show the change without claiming any specific real route is open. Detail where participants learn about a delay.
 
 @@ hixson-domain-dns-change-log-tn | web-hosting | web-design-hixson-tn
-# Create a DNS change log before a Hixson website update
+# Create a DNS change log for Hixson
 Keep a record that explains what was changed and why. For appliance repair companies, a DNS mistake can interrupt the appliance repair page or send new inquiries to the wrong place.
 ## Save a before copy
 Record the current records, where they are managed and whether email shares that DNS zone. Write down the existing website address and form notification inbox. Store account access separately.
@@ -203,7 +203,7 @@ Ask whether a visitor could make a better decision after reading this version. K
 Picture a front bed that gets afternoon sun and has no drip irrigation. Ask who will water new plants and whether the owner wants to keep a clear path to the front door. Plans for a low-care bed and a planting refresh can then diverge.
 
 @@ murphy-budget-review-sheet-nc | google-ads | web-design-murphy-nc
-# A weekly search ad budget review for Murphy tree care companies
+# Ad budget review for Murphy tree care
 Check spending against the capacity to reply and schedule work. A small worksheet makes it easier to decide whether a campaign for tree pruning needs a new budget or a different offer.
 ## Give the week a baseline
 Record ad spend, received inquiries, relevant inquiries and any jobs booked so far. Don’t count your own tests or assume every inquiry has closed by the time the report runs.
@@ -215,7 +215,7 @@ If useful leads are coming in and response is prompt, decide how much spend you 
 For a tree with one branch over a driveway, ask for a photo from ground level and whether it is close to a utility line. The status of nearby wires can determine who is equipped to assess the request.
 
 @@ nashville-service-page-content-tn | web-design | web-design-nashville-tn
-# What to put on a meeting sound setup page in Nashville
+# What sound setup pages need in Nashville
 Someone looking for meeting sound setup needs to decide whether the service fits before they contact event AV companies. A clear page gives them a scope, a condition to check, and a way to take the next step.
 ## Answer the buying question first
 Open with the work you perform and the area you actually serve. Write a short example that names load-in access, power and microphone count. Put small stage lighting on a separate page if it needs a different explanation or booking process.
@@ -227,7 +227,7 @@ Put a contact link next to the scope. Ask for the venue floor plan and event tim
 For a meeting with two presenters and a remote guest, sketch the sound path in plain terms: room microphone, remote audio and recording if requested. Verify the venue’s connection options before the client assumes everything is included.
 
 @@ pigeon-forge-staging-launch-check-tn | web-hosting | web-design-pigeon-forge-tn
-# A staging checklist for changes to Pigeon Forge family attractions websites
+# Staging checklist for Pigeon Forge attractions
 Preview changes away from the live site and test the group admission page before new content or design reaches customers. A staged copy is only useful if you know what to verify.
 ## Test the important job
 Open the updated page and try to request weekday group admissions. Check that the test form accepts number of guests and requested date and sends only to a test inbox. Confirm that links and images work when opened directly.
@@ -239,7 +239,7 @@ Save the previous working version, record which files change and name the person
 For an example group of eight adults and six children, ask whether they need to arrive together and whether age or height rules affect admission. Send families to the relevant availability page with clear group terms.
 
 @@ rome-organic-click-diagnosis-ga | local-seo | web-design-rome-ga
-# Search impressions but few clicks for interior detailing in Rome?
+# Few clicks for interior detailing in Rome?
 Impressions show that Google displayed a result. A page can appear without meeting the person’s intent, or it may appear where few searchers see it. Start by reading the actual queries.
 ## Pick one page and time range
 Use Search Console to filter to the interior detail booking page. Group similar phrases and separate service searches from brand searches. Look at position and impressions together before drawing a conclusion about click rates.
@@ -251,7 +251,7 @@ Record the change date and give the page time to be crawled. Compare equivalent 
 For a car with fabric seats and a stubborn odor, ask how recent the spill was and whether there is a time the owner must collect the car. Be clear that a photo or description helps scope the work without guaranteeing a result.
 
 @@ sevierville-lead-intake-quality-tn | google-ads | web-design-sevierville-tn
-# Qualify paid-search inquiries for direct cabin reservations in Sevierville
+# Cabin reservations inquiries in Sevierville
 The quickest way to improve a paid-search report is to say what a useful inquiry looks like. Use that description in the landing page, form and follow-up process.
 ## Define a match for the team
 Give whoever answers calls a short checklist: work type, location fit and timeframe. Add number of guests and arrival date where it helps separate suitable work from requests your team can’t take, such as a party above the maximum occupancy.
@@ -263,7 +263,7 @@ Share totals for job fit and whether someone replied. Keep contact information p
 For a party choosing a three-night stay, show how the final quote can depend on the number of people and the vehicle situation. Make arrival details visible without sharing private access codes before booking.
 
 @@ sweetwater-landing-page-lead-scorecard-tn | analytics | web-design-sweetwater-tn
-# A landing page lead scorecard for Sweetwater farm shops
+# Lead scorecard for Sweetwater farm shops
 Compare the traffic coming to a page with the work the team can actually take. Start with seasonal produce boxes and choose a few numbers that support a practical decision.
 ## Start with outcomes the team can verify
 Count accepted inquiries, workable requests and quotes sent. Include a simple reason for unqualified requests, such as an order that can’t be filled from current stock. Do not export customer details to analytics.
@@ -275,7 +275,7 @@ Choose whether to clarify a page, try a shorter form or fix a measurement issue.
 For a produce box with a limited harvest, tell a customer what choices they have when one item is unavailable. Put the last pickup time and substitution rules next to the order step so customers can plan their trip.
 
 @@ cumming-ownership-record-ga | web-hosting | cumming-web-design
-# What belongs in a website ownership record for Cumming irrigation companies?
+# Ownership record for Cumming irrigation
 When a vendor or employee changes, your team should still be able to update the sprinkler repair page. Document the accounts and responsibilities before a problem forces you to find them.
 ## Name the owner for each part
 List the domain registrar, website host, DNS host and email provider, then identify who renews each account. Add any booking or form service used for sprinkler zone repair. Keep passwords out of this record.
@@ -287,7 +287,7 @@ Record the last time access was checked and what needs renewal next. Update it a
 Picture an irrigation system where only the back zones fail. A photo of the controller and a note about which zones are affected help separate a local repair from a wider supply issue. Leave live electrical work to the right professional.
 
 @@ decatur-old-listing-landing-page-ga | local-seo | decatur-web-design
-# Check the website link on local listings for Decatur independent bookstores
+# Local listings link for Decatur bookstores
 A directory link left over from a redesign can send visitors to a dead end. Test listings people are likely to use before paying for more citations.
 ## Start with a link inventory
 List your eligible Business Profile and the directories you control. Open the listed website address in a private window. Check whether it redirects to the preferred address or lands on a page with useful information about book club holds.
@@ -299,7 +299,7 @@ Some changes don’t show up immediately. Recheck the public version after the d
 For a group needing twelve copies before Thursday, ask whether any edition is acceptable and how long to hold books. Flag a firm deadline before assigning staff time to a special order.
 
 @@ east-cobb-match-types-inquiry-review-ga | google-ads | east-cobb-web-design
-# What to review before changing keyword match types in East Cobb
+# Review keyword match types in East Cobb
 When a campaign for tub-to-shower conversions brings a mix of good and weak leads, look at what customers searched and what happened after the click. Match type is one setting in the path.
 ## Pull an actual sample
 Choose one time range and sort the visible search terms into work you do, work you don’t and unclear requests. Mark a request for a single fixture at retail for a closer look and note whether it turned into a useful contact.
@@ -311,7 +311,7 @@ Compare spending, accepted contacts and qualified jobs over a comparable period.
 For a first inquiry about a tub-to-shower conversion, ask the customer to show the room entrance and current plumbing side in addition to the tub itself. That helps identify what needs to be reviewed during an estimate.
 
 @@ johns-creek-contact-event-prelaunch-ga | analytics | johns-creek-web-design
-# Test contact tracking before launching a Johns Creek website
+# Test contact tracking for a Johns Creek launch
 Start with the few actions you rely on to measure two-story exterior window cleaning. Check one positive and one negative test for each action before the new site replaces the old reporting setup.
 ## List test paths in plain language
 Write down the page and what the visitor should do. On the window washing estimate page, test a successful inquiry and a missing required field. If customers send number of stories and exterior access, confirm the details reach the inbox without arriving in analytics.
@@ -323,7 +323,7 @@ Document names, the source of each event and the result of each test. Repeat the
 A three-story stairwell window may have a different access problem from a normal upstairs window. Ask how the window is reached and whether screens or other obstacles need attention. Avoid promising a price before checking access.
 
 @@ lilburn-request-form-confirmation-ga | web-design | lilburn-web-design
-# Write a better quote confirmation for formal dress alterations in Lilburn
+# Dress alterations quote confirmations in Lilburn
 After sending a request, customers want to know it arrived and what they need to do next. Use the confirmation to set expectations for a response.
 ## Give the customer a clear receipt
 Confirm receipt only after successful delivery. Say who will respond and when using your actual hours. If replies need the event date and fitting availability, ask the visitor to have that ready when your team follows up.
@@ -335,7 +335,7 @@ Try a correct submission and one with an invalid email in a test environment. Th
 For a dress needed in three weeks, clarify when the first fitting can happen and whether the customer will have the shoes by then. These details help staff judge the schedule before committing to a hem date.
 
 @@ marietta-search-intent-map-ga | local-seo | marietta-web-design
-# Map local apartment moves search intent to the right page in Marietta
+# Apartment moves search intent in Marietta
 A service page should have a clear job. Start by sorting the phrases customers use into questions, price comparisons and requests to hire moving companies.
 ## Sort three sample searches
 Use local apartment moves for the core request, small office moves for a related service, and a request for truck rental without labor as an example of a different intent. Mark the page that can honestly answer each phrase.
@@ -347,7 +347,7 @@ Compare queries and landing pages over a meaningful time range. Note which phras
 For a third-floor apartment move with one lift booking, note the building access window and enough detail about the largest item. A crew can decide whether the expected arrival time is workable rather than revising the plan on move day.
 
 @@ milton-landing-page-match-ga | google-ads | milton-web-design
-# Match a Milton Google ad to the right landing page
+# Match a Milton Google ad to the right page
 A search ad for riding lesson inquiries should open a page where the visitor can confirm the offer and take a next step. Test the connection before buying more clicks.
 ## Compare the exact wording
 Read the ad and the landing page one after the other. If the ad promises riding lesson inquiries, don’t lead with introductory barn visits. If important restrictions affect the job, put them next to the offer.
@@ -359,7 +359,7 @@ List search terms you can see and the jobs your team received. If a request to b
 For a rider returning after a break, ask about recent experience and schedule preferences so the barn can suggest a suitable slot. State what happens if weather changes so a tentative lesson doesn’t become a missed appointment.
 
 @@ roswell-source-medium-inquiry-check-ga | analytics | roswell-web-design
-# Compare inquiry sources for commuter bike tune-ups in Roswell
+# Inquiry sources for bike tune-ups in Roswell
 Traffic reports show where visits came from. A business may also need an intake history to tell which visits became useful inquiries. Put the two views side by side without mixing their definitions.
 ## Use a single review period
 Look at visits to the bike tune-up booking page and accepted requests for the same dates. Group known sources such as organic search, paid search and partner referrals. Keep inquiries with an unknown source in their own row.
@@ -371,7 +371,7 @@ Look at steps that matter to bike repair shops, such as whether requests include
 For a commuter whose brakes rub after a front wheel change, ask whether the sound happens while riding or when the wheel is spun by hand. The repair intake can set an expectation about inspection before quoting parts.
 
 @@ soddy-daisy-photo-permission-workflow-tn | web-design | web-design-soddy-daisy-tn
-# A website photo checklist for Soddy-Daisy pressure washing businesses
+# Photo checklist for Soddy-Daisy pressure washing
 Use photos to help people judge driveway cleaning. Make the image selection part of the job so you don’t end up with a gallery of pictures that say nothing about the service.
 ## Make a shot request
 List the detail that matters from water supply, grade and stain type. Ask for an overview and one close-up. If the image would expose a home address, name or face, plan a different angle or obtain permission first.
