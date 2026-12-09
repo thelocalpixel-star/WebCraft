@@ -38,6 +38,17 @@ class PublishingTest(TestCase):
             self.assertIn(names[0], (self.output / file).read_text())
         self.assertTrue((self.output / 'chattanooga-scheduling-holiday-business-hours.html').exists())
 
+    def test_service_guides_keep_curated_links_ahead_of_recent_articles(self):
+        names = build(ROOT, self.output, datetime.fromisoformat('2026-11-23T14:17:00+00:00'))
+        page = (self.output / 'web-design.html').read_text()
+        guides = re.search(r'<section class="wrap section helpful-guides".*?</section>', page, re.S)
+        self.assertIsNotNone(guides)
+        content = guides.group()
+        archive = content.index('<details class="helpful-guides-archive">')
+        self.assertIn('/website-cost-east-tennessee.html', content[:archive])
+        self.assertIn('/' + names[0], content[archive:])
+        self.assertNotIn('/' + names[0], content[:archive])
+
     def test_all_thirty_days_have_the_full_location_roster(self):
         articles, locations = load_articles(ROOT)
         self.assertEqual(len(articles), 960)

@@ -253,6 +253,90 @@ table.price-table{width:100%;border-collapse:collapse;font-size:15px;line-height
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.studio-layout .helpful-guides {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  column-gap: clamp(24px, 4vw, 56px);
+  row-gap: 16px;
+  margin-block: 32px 48px;
+  padding-block: 28px 0;
+  border-top: 1px solid var(--line);
+}
+.helpful-guides-heading { grid-row: span 2; }
+.studio-layout .helpful-guides h2 {
+  margin: 0 0 8px;
+  font-size: clamp(28px, 3vw, 40px);
+  line-height: 1.15;
+}
+.helpful-guides-heading a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+.helpful-guides-list {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+.helpful-guides-list li { border-bottom: 1px solid var(--line); }
+.helpful-guides-list a,
+.studio-layout .helpful-guides-archive summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  min-height: 52px;
+  padding: 12px 4px;
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+}
+.helpful-guides-list a::after,
+.studio-layout .helpful-guides-archive summary::after {
+  content: "";
+  flex: 0 0 8px;
+  width: 8px;
+  height: 8px;
+  margin-inline-end: 4px;
+  border-block-start: 1.5px solid currentColor;
+  border-inline-end: 1.5px solid currentColor;
+  transform: rotate(45deg);
+}
+.studio-layout .helpful-guides-archive {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.studio-layout .helpful-guides-archive summary { cursor: pointer; }
+.studio-layout .helpful-guides-archive summary::after { transform: rotate(135deg); }
+.studio-layout .helpful-guides-archive[open] summary::after { transform: rotate(-45deg); }
+.studio-layout .helpful-guides-archive summary::-webkit-details-marker { display: none; }
+.helpful-guides-list a:hover,
+.studio-layout .helpful-guides-archive summary:hover {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.helpful-guides :is(a, summary):focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.helpful-guides-archive .city-guide-links { margin: 0; }
+@media (max-width: 700px) {
+  .studio-layout .helpful-guides {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 12px;
+    margin-block: 24px 36px;
+    padding-top: 20px;
+  }
+  .helpful-guides-heading { grid-row: auto; }
+}
 .service-reading > details > div {
   padding: 0 0 20px;
   max-width: 75ch;

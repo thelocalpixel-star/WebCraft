@@ -252,6 +252,11 @@ def update_indexes(output, articles, labels):
             start = '<section class="guide-services">'
             block = f'<section class="related"><h2>Recent guides</h2>{list_html}</section>'
             replacement = block + start
+        elif page in SERVICES:
+            start = one_match(r'<section class="wrap section helpful-guides"[^>]*>.*?</section>', text)
+            archive = ('<details class="helpful-guides-archive"><summary>Recent guides</summary>'
+                       f'{list_html}</details>')
+            replacement = start.replace('</section>', archive + '</section>')
         else:
             start = one_match(r'<section class="wrap section city-reading"[^>]*>\s*(?:<header class="section-title">.*?</header>|<h2>.*?</h2>)', text)
             replacement = start + list_html
