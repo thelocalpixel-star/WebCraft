@@ -708,6 +708,31 @@ table.price-table{width:100%;border-collapse:collapse;font-size:15px;line-height
   padding: 8px 0 0 17px;
 }
 .studio-layout.location-page .city-pricebox li { margin: 0; }
+.studio-layout .city-package-example {
+  display: grid;
+  grid-template-columns: clamp(76px, 10vw, 106px) minmax(0, 1fr);
+  gap: 14px;
+  align-items: center;
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+  padding-top: 14px;
+  color: var(--ink);
+  text-decoration: none;
+  scroll-margin-top: 96px;
+}
+.studio-layout .city-package-example img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: top;
+  border-radius: 8px;
+}
+.studio-layout .city-package-example .eyebrow { margin: 0 0 3px; }
+.studio-layout .city-package-example h2 { margin: 0 0 5px; font-size: 19px; line-height: 1.2; }
+.studio-layout .city-package-example p:not(.eyebrow) { margin: 0 0 6px; font-size: 14px; line-height: 1.4; }
+.studio-layout .city-package-example:hover .textlink { text-decoration: underline; }
 .studio-layout.location-page .city-actions {
   display: flex;
   align-items: center;
