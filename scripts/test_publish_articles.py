@@ -32,9 +32,9 @@ class PublishingTest(TestCase):
         self.assertEqual(names, [])
         self.assertFalse((self.output / '_editorial').exists())
         pages = sorted(self.output.glob('*.html'))
-        self.assertEqual(len(pages), 298)
+        self.assertEqual(len(pages), 303)
         urls = [x.text for x in ET.parse(self.output/'sitemap.xml').findall('{*}url/{*}loc')]
-        self.assertEqual(len(urls), 297)
+        self.assertEqual(len(urls), 302)
         self.assertEqual(len(urls), len(set(urls)))
 
     def test_no_generated_slugs_in_build(self):
