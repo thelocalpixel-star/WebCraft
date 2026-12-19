@@ -4,11 +4,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-  schedule:
-    - cron: '17 9 23-30 11 *'
-      timezone: America/New_York
-    - cron: '17 9 1-22 12 *'
-      timezone: America/New_York
 
 permissions:
   contents: read

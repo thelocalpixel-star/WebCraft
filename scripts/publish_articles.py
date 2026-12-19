@@ -62,7 +62,9 @@ def load_articles(source):
     articles = []
     used = set()
     bodies = set()
-    batches = sorted((source / '_editorial/daily').glob('*.txt'))
+    batches = sorted((source / '_editorial/daily').glob('*.txt')) if (source / '_editorial/daily').is_dir() else []
+    if not batches:
+        return [], {}
     expected = [(FIRST_DAY + timedelta(days=offset)).isoformat() for offset in range(RELEASE_DAYS)]
     if [batch.stem for batch in batches] != expected:
         raise ValueError('Expected a batch for every scheduled release date')
