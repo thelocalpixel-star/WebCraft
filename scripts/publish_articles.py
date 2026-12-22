@@ -24,7 +24,9 @@ SERVICES = {
     'analytics': 'Analytics and tracking',
 }
 EXTRA_MARKETS = {
+    'buckhead-web-design': 'Buckhead, GA',
     'cumming-web-design': 'Cumming, GA',
+    'dacula-web-design': 'Dacula, GA',
     'decatur-web-design': 'Decatur, GA',
     'east-cobb-web-design': 'East Cobb, GA',
     'johns-creek-web-design': 'Johns Creek, GA',
