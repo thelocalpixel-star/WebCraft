@@ -14,14 +14,9 @@ Open http://127.0.0.1:4173.
 
 ## GitHub Pages
 
-In **Settings → Pages**, select **GitHub Actions** as the source. The Pages workflow runs on pushes to `main`, on demand, and at 9:17 a.m. Eastern each day from November 23 through December 22, 2026. It keeps the `localwebcraft.com` domain, verifies the generated site, and deploys it as a single artifact.
+In **Settings → Pages**, select **GitHub Actions** as the source. The Pages workflow runs on pushes to `main` and on demand (`workflow_dispatch`). It keeps the `localwebcraft.com` domain, runs the verification suite, builds `_site/` with `scripts/publish_articles.py`, and deploys it as a single artifact.
 
-All 30 dated batches in `_editorial/daily/` are checked in, with one article per service area each day and 960 articles total. Drafts are visible in this public repository. The workflow runs on GitHub-hosted runners and copies only due articles to the website. The build links each article from Insights, its service and location pages, and the XML sitemap. If a scheduled run is missed, the next successful build picks up anything due.
-
-```sh
-python3 scripts/publish_articles.py --calendar
-python3 scripts/publish_articles.py --output /tmp/webcraft-dec-22 --at 2026-12-22T14:17:00+00:00
-```
+The previously queued `_editorial/daily/` template batches were removed on December 18, 2026, and scheduled releases were stopped. All published pages now live directly as static HTML files at the repository root.
 
 The contact form uses the repository’s existing Web3Forms endpoint. Its confirmation page is handled by Web3Forms. The displayed business designs are illustrative concepts, not client work.
 
